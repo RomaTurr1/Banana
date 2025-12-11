@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox Homework</title>
+
+  <style>
+    /* ========= 1. Базовое ========= */
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .item {
+      width: 80px;
+      height: 80px;
+      background: red;
+    }
+
+    /* ========= 2. Меню ========= */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      background: #eee;
+      padding: 10px;
+      margin-bottom: 40px;
+    }
+    nav a {
+      flex: 1;
+      text-align: center;
+      padding: 10px 0;
+      text-decoration: none;
+      color: #000;
+    }
+
+    /* ========= 3. Карточки ========= */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .card {
+      flex: 1 1 calc(33.33% - 20px);
+      min-width: 200px;
+      background: #f2f2f2;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+    .card h3 {
+      margin: 0 0 10px;
+    }
+
+    /* ========= 4. Центрирование ========= */
+    .full {
+      height: 50vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #fafafa;
+      margin-bottom: 40px;
+    }
+    .box {
+      width: 150px;
+      height: 150px;
+      background: purple;
+    }
+
+    /* ========= 5. Макет ========= */
+    .layout-body {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      height: 60vh;
+      border: 2px solid #000;
+    }
+    header, footer {
+      background: #ccc;
+      padding: 20px;
+      text-align: center;
+    }
+    .content {
+      flex: 1;
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+    .main {
+      flex: 3;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+    .sidebar {
+      flex: 1;
+      background: #e2e2e2;
+      padding: 20px;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h2>1. Базовое</h2>
+  <div class="container">
+    <div class="item"></div>
+    <div class="item"></div>
+    <div class="item"></div>
+    <div class="item"></div>
+    <div class="item"></div>
+  </div>
+
+  <h2>2. Меню</h2>
+  <nav>
+    <a href="#">Главная</a>
+    <a href="#">О нас</a>
+    <a href="#">Услуги</a>
+    <a href="#">Контакты</a>
+  </nav>
+
+  <h2>3. Карточки</h2>
+  <div class="cards">
+    <div class="card"><h3>Товар 1</h3><button>Купить</button></div>
+    <div class="card"><h3>Товар 2</h3><button>Купить</button></div>
+    <div class="card"><h3>Товар 3</h3><button>Купить</button></div>
+    <div class="card"><h3>Товар 4</h3><button>Купить</button></div>
+    <div class="card"><h3>Товар 5</h3><button>Купить</button></div>
+    <div class="card"><h3>Товар 6</h3><button>Купить</button></div>
+  </div>
+
+  <h2>4. Центрирование</h2>
+  <div class="full">
+    <div class="box"></div>
+  </div>
+
+  <h2>5. Макет</h2>
+  <div class="layout-body">
+    <header>Шапка</header>
+    <div class="content">
+      <div class="main">Основной контент</div>
+      <div class="sidebar">Сайдбар</div>
+    </div>
+    <footer>Подвал</footer>
+  </div>
+
+</body>
+</html>
